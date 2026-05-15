@@ -2,6 +2,10 @@
 
 A complete, multi-page responsive website for a fictional insurance company built as a capstone project for **Liberty FSE Phase 1 (WA3411)**.
 
+## 🌐 Live Demo
+
+**View the live site:** https://balajiiguru.github.io/capstone-project/index.html
+
 ## 🖥️ Run Locally
 
 Use any one of these options from the project root:
