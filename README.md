@@ -2,13 +2,6 @@
 
 A complete, multi-page responsive website for a fictional insurance company built as a capstone project for **Liberty FSE Phase 1 (WA3411)**.
 
-## ⚠️ Deployment Note
-
-This project was completed in **Enterprise GitHub**. The option to publish a **GitHub Page** is not available in this environment.  
-I have added the GitHub Actions workflow (`.github/workflows/deploy.yml`) for CI/CD validation and deployment-ready setup.
-
----
-
 ## 🖥️ Run Locally
 
 Use any one of these options from the project root:
